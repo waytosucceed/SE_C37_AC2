@@ -1,0 +1,211 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "Which of the following letters has a rotational symmetry of order 2?",
+    "options": [
+      "N",
+      "D",
+      "A",
+      "T"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q2",
+    "question": "Consider the letters S, X, Z, M, A, E. What fraction of these letters have rotational symmetry?",
+    "options": [
+      "1/2",
+      "2/3",
+      "1/3",
+      "4/6"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q3",
+    "question": "Noah is designing a rotating logo for his project. He wants it to look the same at multiple points when turned around its center. He creates a shape and slowly rotates it, checking how many times it looks identical before completing a full turn. What is the order of rotational symmetry in Noah’s design?<br><img width='40%' src='./assests/images/1.png'>",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q4",
+    "question": "Select the correct statement about the given figure.<br><img width='60%' src='./assests/images/2.png'>",
+    "options": [
+      "It has no rotational symmetry",
+      "It has a rotational symmetry of order 2",
+      "It has a rotational symmetry of order 3",
+      "It has a rotational symmetry of order 4"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q5",
+    "question": "For the given shape write down the number of<br>a) Lines of symmetry,<br>b) Rotational symmetry order<br><img width='50%' src='./assests/images/3.png'>",
+    "options": [
+      "8,3",
+      "4,3",
+      "8,4",
+      "4,4"
+    ],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q6",
+    "question": "Which of the following figures have rotational symmetry about the marked point?<br><img width='60%' src='./assests/images/4.png'>",
+    "options": [
+      "1 and 2",
+      "1 and 3",
+      "1 and 4",
+      "1 and 4"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q7",
+    "question": "A decorative pattern is created with identical sections arranged around a central point. When rotated, the pattern repeats itself multiple times before coming back to its original position. What is the order of rotational symmetry of this pattern?<br><img width='50%' src='./assests/images/5.png'>",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "10"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q8",
+    "question": "Give the order of rotational symmetry of the given grid.<br><img width='50%' src='./assests/images/6.png'>",
+    "options": [
+      "4",
+      "3",
+      "2",
+      "1"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q9",
+    "question": "Shade one square so the given grid will have a rotational symmetry of order 2.<br><img width='50%' src='./assests/images/7.png'>",
+    "options": [
+      "./assests/optionImg/5.png",
+      "./assests/optionImg/6.png",
+      "./assests/optionImg/7.png",
+      "./assests/optionImg/8.png"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q10",
+    "question": "A certain object is placed on a table and spun slowly around its center. At specific angles, it looks exactly the same as it did at the start. How many times does this object match itself in a full turn?<br><img width='40%' src='./assests/images/8.png'>",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q11",
+    "question": "Liam is examining the letters in his name to see which ones look the same when rotated 180 degrees. A letter has rotational symmetry if it appears unchanged after being turned halfway around.<br> How many letters in \"LIAM\" have rotational symmetry?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q12",
+    "question": "What is the order of rotational symmetry of this wheel?<br><img width='40%' src='./assests/images/9.png'>",
+    "options": [
+      "10",
+      "9",
+      "8",
+      "7"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q13",
+    "question": "Select the correct statement about the given figure.<br><img width='50%' src='./assests/images/10.png'>",
+    "options": [
+      "It has a rotational symmetry of order 1",
+      "It has no rotational symmetry",
+      "Both A and B are correct",
+      "Both A and B are incorrect"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q14",
+    "question": "Which of the following shapes has the highest order of rotational symmetry?",
+    "options": [
+      "Rectangle",
+      "Equilateral Triangle",
+      "Square",
+      "Parallelogram"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q15",
+    "question": "Shade 3 more squares so that the given figure will have a rotational symmetry of order 2.<br><img width='50%' src='./assests/images/11.png'>",
+    "options": [
+      "Shade A, B, and C",
+      "Shade A, B, and D",
+      "Shade C, D, and E",
+      "Shade D, E, and F"
+    ],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q16",
+    "question": "Which of the following capital letters has rotational symmetry of order 2 but no lines of symmetry?",
+    "options": [
+      "X",
+      "Z",
+      "H",
+      "O"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q17",
+    "question": "A regular hexagon and a regular triangle share the same center.<br><img width='35%' src='./assests/images/54.png'><br>What is the order of rotational symmetry for the overlapping figure?",
+    "options": [
+      "2",
+      "3",
+      "6",
+      "12"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q18",
+    "question": "Which of the following is true about the scalene triangles?",
+    "options": [
+      "They have no rotational symmetry",
+      "They have a rotational symmetry of order 2",
+      "They have a rotational symmetry of order 3",
+      "They have a rotational symmetry of order 0"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q19",
+    "question": "A kite-shaped figure is rotated around its center. After a full 360° rotation, how many times does it look identical to its original position?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct": 0
+  }
+]
